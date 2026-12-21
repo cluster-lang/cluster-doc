@@ -1,5 +1,7 @@
 # `cluster-doc` — Document Text Extractor: PDF / HTML / CSV / `.cld` → Markdown & AI Chunks
 
+> **Status:** This project is under active development — new features will be continuously added over time, and it is **ready for testing and real-world use**.
+
 `cluster-doc` is a **115 KB** zero-dependency native CLI tool written in pure **Cluster** (`cl`) that replaces 500+ MB Python (`pymupdf` / `unstructured` / `langchain`) installs in AI & RAG pipelines:
 
 - **Multi-Format Extraction**:
